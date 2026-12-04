@@ -1,0 +1,6 @@
+{
+  "name": "N SUPPORT",
+  "description": "Universal social media sharing application with smart original platform deep-linking, community feed, creator profiles, and role-based moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
